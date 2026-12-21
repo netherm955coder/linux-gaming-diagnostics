@@ -4,7 +4,7 @@ Early development build of a native Qt Quick application for Linux and Wayland.
 
 ## Current capabilities
 
-Scan installed gaming tools, count Steam compatibility prefixes, inspect Proton or Wine log lines, and export a report with home paths redacted.
+Scan installed gaming tools, count Steam compatibility prefixes, detect Proton installs and a common 32-bit Vulkan loader, inspect Proton or Wine log lines with a few failure hints, and export a report with home paths redacted.
 
 ## Requirements
 

@@ -23,10 +23,13 @@ private slots:
     const QString log = dir.path() + "/proton.log";
     QFile input(log);
     QVERIFY(input.open(QIODevice::WriteOnly));
-    input.write("err: failed /home/secret/game\n");
+    input.write(
+        "err: failed /home/secret/game\nVK_ERROR_INCOMPATIBLE_DRIVER\n");
     input.close();
     backend.inspectLog(log);
-    QVERIFY(backend.status().contains("1 relevant"));
+    QVERIFY(backend.status().contains("2 relevant"));
+    QVERIFY(backend.findings().join(" ").contains(
+        "Possible Vulkan driver problem"));
     const QString report = dir.path() + "/report.txt";
     backend.exportReport(report);
     QFile output(report);
