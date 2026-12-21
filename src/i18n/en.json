@@ -1,0 +1,21 @@
+{
+  "32-bit Vulkan loader found": "32-bit Vulkan loader found",
+  "32-bit Vulkan loader not found in common paths": "32-bit Vulkan loader not found in common paths",
+  "Absolute Proton or Wine log path": "Absolute Proton or Wine log path",
+  "Absolute report path": "Absolute report path",
+  "Available: %1": "Available: %1",
+  "Cannot open log: %1": "Cannot open log: %1",
+  "Could not save report.": "Could not save report.",
+  "Custom compatibility tools: %1": "Custom compatibility tools: %1",
+  "Export path-redacted report": "Export path-redacted report",
+  "Found %1 relevant log lines.": "Found %1 relevant log lines.",
+  "Inspect log": "Inspect log",
+  "Missing: %1": "Missing: %1",
+  "Proton installs: %1": "Proton installs: %1",
+  "Read-only scan complete.": "Read-only scan complete.",
+  "Report exported.": "Report exported.",
+  "Scan again": "Scan again",
+  "Steam prefixes: %1": "Steam prefixes: %1",
+  "Vulkan GPU detected": "Vulkan GPU detected",
+  "Vulkan summary did not identify a GPU": "Vulkan summary did not identify a GPU"
+}
